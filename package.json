@@ -1,6 +1,6 @@
 {
   "name": "@caizk/markdown-preview-enhanced",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A React markdown preview component with KaTeX math, mermaid diagrams and syntax highlighting. Based on vscode-markdown-preview-enhanced.",
   "keywords": [
     "react",
