@@ -26,7 +26,7 @@
 ## 安装
 
 ```sh
-npm install @choi/markdown-preview-enhanced
+npm install @caizk/markdown-preview-enhanced
 ```
 
 `react`（>= 17）是 peer dependency，需要你的应用中已安装。
@@ -38,9 +38,9 @@ npm install @choi/markdown-preview-enhanced
 适用于 Vite、webpack、Rollup、Next.js 等的标准方式：
 
 ```tsx
-import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
-import '@choi/markdown-preview-enhanced/styles.css';
-import '@choi/markdown-preview-enhanced/katex.css';
+import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
+import '@caizk/markdown-preview-enhanced/styles.css';
+import '@caizk/markdown-preview-enhanced/katex.css';
 ```
 
 ### UMD + CDN `<script>`
@@ -51,15 +51,15 @@ import '@choi/markdown-preview-enhanced/katex.css';
 ```html
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/styles.css"
+  href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/styles.css"
 />
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
+  href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
 />
 <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/index.umd.js"></script>
+<script src="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/index.umd.js"></script>
 <script>
   const { MarkdownPreview, renderMarkdownToHtml } =
     window.ReactMarkdownPreviewEnhanced;
@@ -84,12 +84,12 @@ import '@choi/markdown-preview-enhanced/katex.css';
     "imports": {
       "react": "https://esm.sh/react@18",
       "react-dom/client": "https://esm.sh/react-dom@18/client",
-      "@choi/markdown-preview-enhanced": "https://esm.sh/@choi/markdown-preview-enhanced@0.1.0?external=react"
+      "@caizk/markdown-preview-enhanced": "https://esm.sh/@caizk/markdown-preview-enhanced@0.1.0?external=react"
     }
   }
 </script>
 <script type="module">
-  import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
+  import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
 </script>
 ```
 
@@ -101,8 +101,8 @@ import '@choi/markdown-preview-enhanced/katex.css';
 
 | 导入路径                                     | 内容                                  |
 | -------------------------------------------- | ------------------------------------- |
-| `@choi/markdown-preview-enhanced/styles.css` | 预览主题（亮/暗）+ Prism 代码高亮配色 |
-| `@choi/markdown-preview-enhanced/katex.css`  | KaTeX 样式表（字体文件随包发布）      |
+| `@caizk/markdown-preview-enhanced/styles.css` | 预览主题（亮/暗）+ Prism 代码高亮配色 |
+| `@caizk/markdown-preview-enhanced/katex.css`  | KaTeX 样式表（字体文件随包发布）      |
 
 通过 CDN 引入时使用 `dist/styles.css` 和 `dist/katex.min.css`——
 `katex.min.css` 中的字体路径相对于 CSS 文件解析，因此 CDN 字体开箱即用。
@@ -138,7 +138,7 @@ mermaid 代码块会输出为 `<pre class="rmpe-mermaid">` 占位符。不使用
 
 ```js
 import mermaid from 'mermaid';
-import { renderMarkdownToHtml } from '@choi/markdown-preview-enhanced';
+import { renderMarkdownToHtml } from '@caizk/markdown-preview-enhanced';
 
 container.innerHTML = renderMarkdownToHtml(md);
 mermaid.initialize({ startOnLoad: false, theme: 'default' });

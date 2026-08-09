@@ -1,4 +1,4 @@
-# @choi/markdown-preview-enhanced
+# @caizk/markdown-preview-enhanced
 
 A React markdown preview component with KaTeX math, mermaid diagrams, syntax
 highlighting, GFM, emoji, task lists, wiki links and YAML front matter.
@@ -24,18 +24,18 @@ highlighting, GFM, emoji, task lists, wiki links and YAML front matter.
 ## Install
 
 ```sh
-npm install @choi/markdown-preview-enhanced
+npm install @caizk/markdown-preview-enhanced
 # or
-yarn add @choi/markdown-preview-enhanced
-pnpm add @choi/markdown-preview-enhanced
+yarn add @caizk/markdown-preview-enhanced
+pnpm add @caizk/markdown-preview-enhanced
 ```
 
 ## Quick start (ESM)
 
 ```tsx
-import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
-import '@choi/markdown-preview-enhanced/styles.css';
-import '@choi/markdown-preview-enhanced/katex.css'; // KaTeX stylesheet + fonts
+import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
+import '@caizk/markdown-preview-enhanced/styles.css';
+import '@caizk/markdown-preview-enhanced/katex.css'; // KaTeX stylesheet + fonts
 
 export function App() {
   return (
@@ -52,16 +52,16 @@ export function App() {
 ```html
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/styles.css"
+  href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/styles.css"
 />
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
+  href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
 />
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/index.umd.js"></script>
+<script src="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/index.umd.js"></script>
 <script>
   const { MarkdownPreview } = window.ReactMarkdownPreviewEnhanced;
   ReactDOM.createRoot(document.getElementById('root')).render(
@@ -130,7 +130,7 @@ synchronization, and reveal.js presentations.
 
 ---
 
-# @choi/markdown-preview-enhanced（中文）
+# @caizk/markdown-preview-enhanced（中文）
 
 一个 React Markdown 预览组件，支持 KaTeX 数学公式、mermaid 图表、代码语法
 高亮、GFM、emoji、任务列表、wiki 链接和 YAML front matter。
@@ -145,15 +145,15 @@ synchronization, and reveal.js presentations.
 ## 安装
 
 ```sh
-npm install @choi/markdown-preview-enhanced
+npm install @caizk/markdown-preview-enhanced
 ```
 
 ## 快速开始
 
 ```tsx
-import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
-import '@choi/markdown-preview-enhanced/styles.css';
-import '@choi/markdown-preview-enhanced/katex.css';
+import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
+import '@caizk/markdown-preview-enhanced/styles.css';
+import '@caizk/markdown-preview-enhanced/katex.css';
 
 export function App() {
   return <MarkdownPreview markdown={'# 你好 :tada:\n\n$e^{i\\pi}+1=0$'} />;

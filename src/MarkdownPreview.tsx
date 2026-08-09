@@ -32,7 +32,7 @@ async function renderMermaidDiagrams(
   try {
     await mermaid.run({ nodes, suppressErrors: true });
   } catch (error) {
-    console.error('[@choi/markdown-preview-enhanced] mermaid failed:', error);
+    console.error('[@caizk/markdown-preview-enhanced] mermaid failed:', error);
   }
 }
 
@@ -41,7 +41,7 @@ async function renderMermaidDiagrams(
  * syntax highlighting, emoji, task lists and wiki links.
  *
  * Remember to include the stylesheet:
- * `import '@choi/markdown-preview-enhanced/styles.css';`
+ * `import '@caizk/markdown-preview-enhanced/styles.css';`
  * plus KaTeX's stylesheet (see README).
  */
 export function MarkdownPreview({

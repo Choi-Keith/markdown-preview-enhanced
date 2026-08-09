@@ -2,7 +2,7 @@ import { useState } from 'react';
 import {
   MarkdownPreview,
   type MarkdownPreviewConfig,
-} from '@choi/markdown-preview-enhanced';
+} from '@caizk/markdown-preview-enhanced';
 import { sampleMarkdown } from './sample';
 
 export function App() {
@@ -21,7 +21,7 @@ export function App() {
   return (
     <div className="app">
       <header className="toolbar">
-        <strong>@choi/markdown-preview-enhanced</strong>
+        <strong>@caizk/markdown-preview-enhanced</strong>
 
         <label>
           Preview theme

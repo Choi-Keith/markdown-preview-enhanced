@@ -1,4 +1,4 @@
-# Agent Instructions for @choi/markdown-preview-enhanced
+# Agent Instructions for @caizk/markdown-preview-enhanced
 
 This file provides context for AI coding agents working in this repository.
 

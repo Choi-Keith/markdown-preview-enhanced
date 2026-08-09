@@ -27,7 +27,7 @@ API, theming, SSR notes and troubleshooting.
 ## Installation
 
 ```sh
-npm install @choi/markdown-preview-enhanced
+npm install @caizk/markdown-preview-enhanced
 ```
 
 `react` (>= 17) is a peer dependency and must be installed in your app.
@@ -39,9 +39,9 @@ npm install @choi/markdown-preview-enhanced
 The standard way for Vite, webpack, Rollup, Next.js, etc.
 
 ```tsx
-import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
-import '@choi/markdown-preview-enhanced/styles.css';
-import '@choi/markdown-preview-enhanced/katex.css';
+import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
+import '@caizk/markdown-preview-enhanced/styles.css';
+import '@caizk/markdown-preview-enhanced/katex.css';
 ```
 
 ### UMD via CDN `<script>`
@@ -52,15 +52,15 @@ the package, which registers the global `ReactMarkdownPreviewEnhanced`:
 ```html
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/styles.css"
+  href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/styles.css"
 />
 <link
   rel="stylesheet"
-  href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
+  href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
 />
 <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-<script src="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/index.umd.js"></script>
+<script src="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/index.umd.js"></script>
 <script>
   const { MarkdownPreview, renderMarkdownToHtml } =
     window.ReactMarkdownPreviewEnhanced;
@@ -85,12 +85,12 @@ Modern browsers can import the package straight from a CDN:
     "imports": {
       "react": "https://esm.sh/react@18",
       "react-dom/client": "https://esm.sh/react-dom@18/client",
-      "@choi/markdown-preview-enhanced": "https://esm.sh/@choi/markdown-preview-enhanced@0.1.0?external=react"
+      "@caizk/markdown-preview-enhanced": "https://esm.sh/@caizk/markdown-preview-enhanced@0.1.0?external=react"
     }
   }
 </script>
 <script type="module">
-  import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
+  import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
 </script>
 ```
 
@@ -102,8 +102,8 @@ Two stylesheets are needed for full rendering:
 
 | Import                                       | Content                                          |
 | -------------------------------------------- | ------------------------------------------------ |
-| `@choi/markdown-preview-enhanced/styles.css` | Preview themes (light/dark) + Prism token colors |
-| `@choi/markdown-preview-enhanced/katex.css`  | KaTeX stylesheet (fonts ship in the package)     |
+| `@caizk/markdown-preview-enhanced/styles.css` | Preview themes (light/dark) + Prism token colors |
+| `@caizk/markdown-preview-enhanced/katex.css`  | KaTeX stylesheet (fonts ship in the package)     |
 
 From a CDN, use `dist/styles.css` and `dist/katex.min.css` — the font paths in
 `katex.min.css` resolve relative to the CSS file, so CDN fonts work out of the
@@ -141,7 +141,7 @@ upgrade them to diagrams without React:
 
 ```js
 import mermaid from 'mermaid';
-import { renderMarkdownToHtml } from '@choi/markdown-preview-enhanced';
+import { renderMarkdownToHtml } from '@caizk/markdown-preview-enhanced';
 
 container.innerHTML = renderMarkdownToHtml(md);
 mermaid.initialize({ startOnLoad: false, theme: 'default' });

@@ -3,31 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@choi/markdown-preview-enhanced — ESM via CDN example</title>
+    <title>@caizk/markdown-preview-enhanced — ESM via CDN example</title>
     <!--
       Simple example (ESM flavor): use an import map + esm.sh so modern
       browsers can `import` the package straight from a CDN. No build step.
 
       To test locally before publishing, replace the esm.sh URL for
-      @choi/markdown-preview-enhanced with a local static server pointing at
+      @caizk/markdown-preview-enhanced with a local static server pointing at
       the repo, e.g. `http://localhost:8080/dist/index.esm.js`, and serve the
       repo root (`npx http-server ../.. -p 8080 --cors`). The CSS links can
       point at ../../dist/... as well.
     -->
     <link
       rel="stylesheet"
-      href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/styles.css"
+      href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/styles.css"
     />
     <link
       rel="stylesheet"
-      href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
+      href="https://unpkg.com/@caizk/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
     />
     <script type="importmap">
       {
         "imports": {
           "react": "https://esm.sh/react@18",
           "react-dom/client": "https://esm.sh/react-dom@18/client",
-          "@choi/markdown-preview-enhanced": "https://esm.sh/@choi/markdown-preview-enhanced@0.1.0?external=react"
+          "@caizk/markdown-preview-enhanced": "https://esm.sh/@caizk/markdown-preview-enhanced@0.1.0?external=react"
         }
       }
     </script>
@@ -38,7 +38,7 @@
     <script type="module">
       import React from 'react';
       import { createRoot } from 'react-dom/client';
-      import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
+      import { MarkdownPreview } from '@caizk/markdown-preview-enhanced';
 
       const markdown = [
         '# Hello, ESM! :rocket:',

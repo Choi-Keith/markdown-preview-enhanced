@@ -1,6 +1,6 @@
 # Complex example (Vite + React + TypeScript)
 
-A full Vite application demonstrating `@choi/markdown-preview-enhanced`:
+A full Vite application demonstrating `@caizk/markdown-preview-enhanced`:
 
 - live markdown editor with split-pane preview
 - preview theme switch (github-light / github-dark)
@@ -22,14 +22,14 @@ Then open the URL Vite prints (usually http://localhost:5173).
 
 `npm run build` produces a production bundle in `dist/`.
 
-The package is referenced as `"@choi/markdown-preview-enhanced": "file:../.."`,
+The package is referenced as `"@caizk/markdown-preview-enhanced": "file:../.."`,
 so run `npm run build` in the repository root first to produce `dist/`.
 
 ---
 
 # 复杂示例（Vite + React + TypeScript）
 
-一个完整的 Vite 应用，演示 `@choi/markdown-preview-enhanced` 的各项能力：
+一个完整的 Vite 应用，演示 `@caizk/markdown-preview-enhanced` 的各项能力：
 
 - 左右分栏的 Markdown 实时编辑预览
 - 预览主题切换（github-light / github-dark）
@@ -50,5 +50,5 @@ npm run dev
 
 `npm run build` 会在 `dist/` 生成生产构建。
 
-示例通过 `"@choi/markdown-preview-enhanced": "file:../.."` 引用本包，
+示例通过 `"@caizk/markdown-preview-enhanced": "file:../.."` 引用本包，
 请先在仓库根目录运行 `npm run build` 生成 `dist/`。

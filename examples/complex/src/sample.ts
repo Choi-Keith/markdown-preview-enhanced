@@ -1,6 +1,6 @@
 export const sampleMarkdown = `---
 title: Complex example
-author: @choi/markdown-preview-enhanced
+author: @caizk/markdown-preview-enhanced
 tags: [markdown, react]
 ---
 

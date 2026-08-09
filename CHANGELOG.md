@@ -4,7 +4,7 @@
 
 Initial release.
 
-`@choi/markdown-preview-enhanced` is a rewrite of
+`@caizk/markdown-preview-enhanced` is a rewrite of
 [vscode-markdown-preview-enhanced](https://github.com/shd101wyy/vscode-markdown-preview-enhanced)
 (by Yiyi Wang) as a standalone React component for the web:
 
