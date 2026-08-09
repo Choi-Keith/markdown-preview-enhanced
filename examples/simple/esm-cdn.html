@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@choi/markdown-preview-enhanced — ESM via CDN example</title>
+    <!--
+      Simple example (ESM flavor): use an import map + esm.sh so modern
+      browsers can `import` the package straight from a CDN. No build step.
+
+      To test locally before publishing, replace the esm.sh URL for
+      @choi/markdown-preview-enhanced with a local static server pointing at
+      the repo, e.g. `http://localhost:8080/dist/index.esm.js`, and serve the
+      repo root (`npx http-server ../.. -p 8080 --cors`). The CSS links can
+      point at ../../dist/... as well.
+    -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/styles.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
+    />
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@18",
+          "react-dom/client": "https://esm.sh/react-dom@18/client",
+          "@choi/markdown-preview-enhanced": "https://esm.sh/@choi/markdown-preview-enhanced@0.1.0?external=react"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="module">
+      import React from 'react';
+      import { createRoot } from 'react-dom/client';
+      import { MarkdownPreview } from '@choi/markdown-preview-enhanced';
+
+      const markdown = [
+        '# Hello, ESM! :rocket:',
+        '',
+        'Imported straight from a CDN with an **import map**.',
+        '',
+        '| Import method | Build step? |',
+        '| ------------- | ----------- |',
+        '| ESM + import map | No |',
+        '| UMD `<script>` | No |',
+        '| npm + bundler | Yes |',
+        '',
+        '$$',
+        '\\int_0^1 x^2\\,dx = \\frac{1}{3}',
+        '$$',
+      ].join('\n');
+
+      createRoot(document.getElementById('root')).render(
+        React.createElement(MarkdownPreview, { markdown }),
+      );
+    </script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@choi/markdown-preview-enhanced — UMD example</title>
+    <!--
+      Simple example: everything is loaded from CDN with <script>/<link> tags.
+      No build step required. Just open this file in a browser
+      (after the package is published on npm).
+
+      To test locally before publishing:
+      1. Run `npm run build` in the package root.
+      2. Replace the two unpkg URLs below with `../../dist/styles.css`,
+         `../../dist/katex.min.css` and `../../dist/index.umd.js`.
+    -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/styles.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/katex.min.css"
+    />
+  </head>
+  <body>
+    <div id="root">;lekropero</div>
+
+    <!-- React UMD builds (peer dependencies) -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.production.min.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"
+    ></script>
+
+    <!-- The UMD build of this package; exposes `ReactMarkdownPreviewEnhanced` -->
+    <script
+      crossorigin
+      src="https://unpkg.com/@choi/markdown-preview-enhanced@0.1.0/dist/index.umd.js"
+    ></script>
+
+    <script>
+      const { MarkdownPreview } = window.ReactMarkdownPreviewEnhanced;
+
+      const markdown = [
+        '# Hello, UMD! :tada:',
+        '',
+        'This page uses **only** `<script>` tags — no bundler.',
+        '',
+        '- [x] Load React from CDN',
+        '- [x] Load `@choi/markdown-preview-enhanced` from CDN',
+        '- [ ] Profit',
+        '',
+        'Math works too: $e^{i\\pi} + 1 = 0$',
+        '',
+        '```js',
+        "console.log('syntax highlighting');",
+        '```',
+      ].join('\n');
+
+      const root = ReactDOM.createRoot(document.getElementById('root'));
+      root.render(
+        React.createElement(MarkdownPreview, {
+          markdown,
+          config: { previewTheme: 'github-light' },
+        }),
+      );
+    </script>
+  </body>
+</html>
