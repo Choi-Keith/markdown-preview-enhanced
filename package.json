@@ -50,6 +50,7 @@
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
+    "changelog": "node scripts/generate-changelog.mjs",
     "test": "npm run build && node --test test/*.test.mjs",
     "check:all": "npm run check:eslint && npm run check:prettier",
     "check:eslint": "eslint \"src/**/*\" \"scripts/**/*\"",
