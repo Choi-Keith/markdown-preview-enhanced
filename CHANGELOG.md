@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+
+- chore: update version to 1.0.0 in package.json
+- feat: add Chinese README for markdown preview component
+
 ## 0.1.0
 
 Initial release.
